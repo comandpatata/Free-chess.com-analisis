@@ -1,0 +1,16 @@
+{
+  "name": "analizador-de-ajedrez",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Analizador de ajedrez web con Stockfish local, cuentas opcionales, historial y estadísticas personales.",
+  "scripts": {
+    "test": "node tests/piece-default.test.cjs && node tests/forced-mate-classification.test.cjs && node tests/settings-ui-and-audio.test.cjs && node tests/cloud-app.test.cjs && node tests/i18n.test.cjs",
+    "test:pieces": "node tests/piece-default.test.cjs",
+    "test:mate": "node tests/forced-mate-classification.test.cjs",
+    "test:settings": "node tests/settings-ui-and-audio.test.cjs",
+    "test:cloud": "node tests/cloud-app.test.cjs && node tests/i18n.test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
